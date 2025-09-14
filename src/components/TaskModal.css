@@ -1,0 +1,104 @@
+/* Fullscreen overlay */
+.tm-modal-overlay {
+ position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: rgba(0, 0, 0, 0.5);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 1000;
+}
+
+/* Modal box */
+.tm-modal {
+  background: #fff;
+  padding: 20px;
+  border-radius: 8px;
+  width: 400px;
+  max-width: 90%;
+  box-shadow: 0 5px 20px rgba(0, 0, 0, 0.3);
+}
+
+/* Title */
+.tm-modal h2 {
+  margin-top: 0;
+}
+
+/* Form fields */
+.tm-modal .field {
+  margin-bottom: 15px;
+}
+
+.tm-modal label {
+  display: block;
+  font-size: 14px;
+  font-weight: 600;
+  margin-bottom: 6px;
+  color: #444;
+}
+
+.tm-modal input,
+.tm-modal textarea,
+.tm-modal select {
+  width: 100%;
+  padding: 10px 12px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  font-size: 14px;
+  outline: none;
+  transition: border 0.2s ease;
+}
+
+.tm-modal input:focus,
+.tm-modal textarea:focus,
+.tm-modal select:focus {
+  border-color: #007bff;
+}
+
+.tm-modal small {
+  color: red;
+  font-size: 12px;
+}
+
+/* Actions */
+.tm-modal .actions {
+  display: flex;
+  justify-content: flex-end;
+  gap: 10px;
+}
+
+.tm-modal button {
+  padding: 8px 16px;
+  border: none;
+  border-radius: 6px;
+  font-size: 14px;
+  cursor: pointer;
+  transition: background 0.2s ease;
+}
+
+.tm-modal button[type="button"] {
+  background: #f0f0f0;
+  color: #333;
+}
+
+.tm-modal button[type="button"]:hover {
+  background: #ddd;
+}
+
+.tm-modal button[type="submit"] {
+  background: #007bff;
+  color: #fff;
+}
+
+.tm-modal button[type="submit"]:hover {
+  background: #0056b3;
+}
+
+/* Animation */
+@keyframes fadeIn {
+  from { opacity: 0; transform: scale(0.95); }
+  to { opacity: 1; transform: scale(1); }
+}

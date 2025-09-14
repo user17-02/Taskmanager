@@ -1,0 +1,58 @@
+.tm-task-card-dashboard {
+  background: #fff;
+  border-radius: 12px;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+  padding: 1rem 1.2rem;
+  margin-bottom: 1rem;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.tm-task-card-dashboard:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+}
+
+.tm-task-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.tm-task-title {
+  font-size: 1.1rem;
+  font-weight: 600;
+  margin: 0;
+}
+
+.tm-task-desc {
+  margin: 0.6rem 0;
+  color: #555;
+}
+
+.tm-task-meta {
+  font-size: 0.8rem;
+  color: #888;
+}
+
+.tm-badge {
+  padding: 0.3rem 0.6rem;
+  border-radius: 6px;
+  font-size: 0.75rem;
+  font-weight: 500;
+  text-transform: capitalize;
+}
+
+.tm-badge.todo {
+  background: #fff3e0;
+  color: #e65100;
+}
+
+.tm-badge.inprogress {
+  background: #e3f2fd;
+  color: #1565c0;
+}
+
+.tm-badge.done {
+  background: #e8f5e9;
+  color: #2e7d32;
+}
